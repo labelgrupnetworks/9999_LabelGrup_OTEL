@@ -1,0 +1,9 @@
+/.idea
+/.DS_Store
+/.fleet
+/.git
+/.vscode
+/tests/storage
+/vendor
+.phpunit.result.cache
+composer.lock

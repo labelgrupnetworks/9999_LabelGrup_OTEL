@@ -1,0 +1,50 @@
+{
+  "name": "labelgrupnetworks/9999_LabelGrup_OTEL",
+  "description": "Grafana Loki Logging Package",
+  "type": "library",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^10.0|^11.0|^11.0|^12.0|^13.0",
+    "nyholm/psr7": "^1.8",
+    "open-telemetry/sdk": "^1.14",
+    "symfony/http-client": "^7.4"
+  },
+  "require-dev": {
+    "laravel/pint": "^1.16",
+    "orchestra/testbench": "^8.23",
+    "phpunit/phpunit": "^9.5"
+  },
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "LokiLogging\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "LokiLogging\\Test\\": "tests/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Eric RF",
+      "email": "erojas@labelgrup.com"
+    }
+  ],
+  "minimum-stability": "stable",
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "php-http/discovery": true,
+      "tbachert/spi": true
+    }
+  },
+  "prefer-stable": true,
+  "extra": {
+    "laravel": {
+      "providers": [
+        "LokiLogging\\LokiLoggingServiceProvider"
+      ]
+    }
+  }
+}
