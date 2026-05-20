@@ -9,7 +9,7 @@ Every log entry is enriched with a `trace_id` and `span_id` so HTTP requests, CL
 ## 📦 Installation
 
 ```bash
-composer require labelgrupnetworks/9999_LabelGrup_OTEL
+composer require labelgrupnetworks/opentelemetry-sdk
 ```
 
 Publish the config file:

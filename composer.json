@@ -1,5 +1,5 @@
 {
-  "name": "labelgrupnetworks/9999_LabelGrup_OTEL",
+  "name": "labelgrupnetworks/opentelemetry-sdk",
   "description": "Grafana Loki Logging Package",
   "type": "library",
   "require": {
